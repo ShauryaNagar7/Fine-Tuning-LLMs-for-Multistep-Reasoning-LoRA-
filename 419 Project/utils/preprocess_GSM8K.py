@@ -9,7 +9,7 @@ def clean_gsm8k_logic(text):
 
 def preprocess_minimal(num_samples=None, output_dir="data/processed"):
     print(" Downloading GSM8K (Main)...")
-    dataset = load_dataset("openai/gsm8k", "main", split="train")
+    dataset = load_dataset("openai/gsm8k", "main", split="test")
 
     # 1. No Duplicate Samples
     # GSM8K is generally clean, but this ensures uniqueness based on the question
@@ -49,7 +49,7 @@ def preprocess_minimal(num_samples=None, output_dir="data/processed"):
 
     # Save the output
     os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "gsm8k_train_full.jsonl")
+    output_path = os.path.join(output_dir, "gsm8k_test_full.jsonl")
     
     with open(output_path, "w", encoding="utf-8") as f:
         for entry in processed_data:

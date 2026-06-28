@@ -1,0 +1,31 @@
+# Environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Data 
+data/raw_data/
+data/processed_data/
+*.csv
+*.jsonl
+
+# Model Weights & Adapters
+adapters/
+outputs/
+checkpoint-*/
+*.pt
+*.bin
+*.safetensors
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs & Visualization
+logs/
+wandb/
+
+*.zip
+419 Project/models/
